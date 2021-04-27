@@ -1,4 +1,4 @@
-Temas tocados en las preguntas de hoy que pueden ser repsados y les recomiendo lectura para que sus habilidades mejoren. 
+Temas tocados en las preguntas de hoy que pueden ser repasados y les recomiendo lectura para que sus habilidades mejoren. 
 1. [LOOP INVARIANCE](https://yourbasic.org/algorithms/loop-invariants-explained/)
 Q11,Q12,Q13,Q14,Q15
 
